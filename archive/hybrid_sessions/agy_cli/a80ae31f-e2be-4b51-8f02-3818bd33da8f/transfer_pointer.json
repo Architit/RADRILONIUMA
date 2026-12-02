@@ -1,0 +1,9 @@
+{
+  "session_id": "a80ae31f-e2be-4b51-8f02-3818bd33da8f",
+  "surface": "agy_cli",
+  "linked_active_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "target_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "capsule_id": "SSN-CAPSULE-648F4BF5-18FE725C",
+  "cluster_merkle_sha256": "74bd0a930b14a306d36911f52d6793637a42172bef66b5746123ec14c9a74125",
+  "updated_at_utc": "2026-11-29T00:32:31.142279+00:00"
+}

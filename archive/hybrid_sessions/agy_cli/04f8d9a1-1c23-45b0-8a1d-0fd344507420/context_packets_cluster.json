@@ -1,0 +1,29 @@
+{
+  "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
+  "session_id": "04f8d9a1-1c23-45b0-8a1d-0fd344507420",
+  "surface": "agy_cli",
+  "clustered_at_utc": "2026-12-02T09:56:25.238515+00:00",
+  "total_steps": 1,
+  "total_bytes": 556,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "packet_step_window": 25,
+  "packet_count": 1,
+  "packets": [
+    {
+      "packet_id": "PKT-04F8D9A1-0001",
+      "session_id": "04f8d9a1-1c23-45b0-8a1d-0fd344507420",
+      "surface": "agy_cli",
+      "step_start": 1,
+      "step_end": 1,
+      "step_count": 1,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "roles": [
+        "USER_INPUT"
+      ],
+      "payload_sha256": "2ca247dc321fbec16b9b9d63512dff5fd39804c519a62f24903333feff539c93"
+    }
+  ],
+  "cluster_merkle_sha256": "d3777480c35ec0283833009f6888c10858ba2e0be354fed9277cd68f5a529523"
+}

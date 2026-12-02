@@ -1,0 +1,65 @@
+{
+  "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
+  "session_id": "8ddf500d-91a8-42db-8a66-da49748eac57",
+  "surface": "agy_cli",
+  "clustered_at_utc": "2026-12-02T09:56:16.447571+00:00",
+  "total_steps": 71,
+  "total_bytes": 201525,
+  "total_input_tokens": 211485,
+  "total_output_tokens": 17675,
+  "packet_step_window": 25,
+  "packet_count": 3,
+  "packets": [
+    {
+      "packet_id": "PKT-8DDF500D-0001",
+      "session_id": "8ddf500d-91a8-42db-8a66-da49748eac57",
+      "surface": "agy_cli",
+      "step_start": 1,
+      "step_end": 25,
+      "step_count": 25,
+      "input_tokens": 61161,
+      "output_tokens": 8376,
+      "roles": [
+        "USER_INPUT",
+        "PLANNER_RESPONSE",
+        "GENERIC"
+      ],
+      "payload_sha256": "29b10bf94948212107511412b1aed03f874c2c29e30021ad81d5accfc44355de"
+    },
+    {
+      "packet_id": "PKT-8DDF500D-0002",
+      "session_id": "8ddf500d-91a8-42db-8a66-da49748eac57",
+      "surface": "agy_cli",
+      "step_start": 26,
+      "step_end": 50,
+      "step_count": 25,
+      "input_tokens": 139571,
+      "output_tokens": 6903,
+      "roles": [
+        "GENERIC",
+        "USER_INPUT",
+        "SYSTEM_MESSAGE",
+        "PLANNER_RESPONSE"
+      ],
+      "payload_sha256": "7322014c1141ebe897add1d8dec4abf4bc548deecf0a0031a305b54063ab5245"
+    },
+    {
+      "packet_id": "PKT-8DDF500D-0003",
+      "session_id": "8ddf500d-91a8-42db-8a66-da49748eac57",
+      "surface": "agy_cli",
+      "step_start": 51,
+      "step_end": 71,
+      "step_count": 21,
+      "input_tokens": 10753,
+      "output_tokens": 2396,
+      "roles": [
+        "USER_INPUT",
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "0c24987c85f1da977f90e81332ba7a86d886d8226cdb4c5252ba605f82804bff"
+    }
+  ],
+  "cluster_merkle_sha256": "c40e22c5dee385e5786b1e75a87cb051f0d11944f5a7632e9c643b4c62d40931"
+}

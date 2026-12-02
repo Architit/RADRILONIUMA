@@ -2,7 +2,7 @@
   "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
   "session_id": "379dae24-1133-4f74-bcdb-e4a5079da781",
   "surface": "agy_cli",
-  "clustered_at_utc": "2026-11-22T10:51:48.235171+00:00",
+  "clustered_at_utc": "2026-11-22T12:02:17.564407+00:00",
   "total_steps": 109,
   "total_bytes": 124985,
   "total_input_tokens": 165297,

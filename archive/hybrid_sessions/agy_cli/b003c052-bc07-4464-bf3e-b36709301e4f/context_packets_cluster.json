@@ -1,0 +1,145 @@
+{
+  "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
+  "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+  "surface": "agy_cli",
+  "clustered_at_utc": "2026-12-02T09:56:33.861571+00:00",
+  "total_steps": 182,
+  "total_bytes": 405174,
+  "total_input_tokens": 455944,
+  "total_output_tokens": 52087,
+  "packet_step_window": 25,
+  "packet_count": 8,
+  "packets": [
+    {
+      "packet_id": "PKT-B003C052-0001",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 1,
+      "step_end": 25,
+      "step_count": 25,
+      "input_tokens": 49045,
+      "output_tokens": 6451,
+      "roles": [
+        "USER_INPUT",
+        "PLANNER_RESPONSE",
+        "GENERIC"
+      ],
+      "payload_sha256": "02ac1cd2c6ca4a122e39eaa2cd854b19eb4118f780b2195d26837717b5a0808a"
+    },
+    {
+      "packet_id": "PKT-B003C052-0002",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 26,
+      "step_end": 50,
+      "step_count": 25,
+      "input_tokens": 59007,
+      "output_tokens": 8487,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "5a7985485832d16fc683e5a5f872b08202776bb8a688e3509710d07be9bd5194"
+    },
+    {
+      "packet_id": "PKT-B003C052-0003",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 51,
+      "step_end": 75,
+      "step_count": 25,
+      "input_tokens": 45143,
+      "output_tokens": 5068,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "bb1d85dc362c7c90e940c04dac4f1b7c116233ab1410888615f33002e7fbbc0d"
+    },
+    {
+      "packet_id": "PKT-B003C052-0004",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 76,
+      "step_end": 100,
+      "step_count": 25,
+      "input_tokens": 26700,
+      "output_tokens": 6691,
+      "roles": [
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE",
+        "USER_INPUT"
+      ],
+      "payload_sha256": "ebddca92873edc334344fb5e7fe1e6d3c5be988a6863908537531faf9396efdd"
+    },
+    {
+      "packet_id": "PKT-B003C052-0005",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 101,
+      "step_end": 125,
+      "step_count": 25,
+      "input_tokens": 185475,
+      "output_tokens": 2741,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "2a1073187419075d64674f2ee9d898b1c2902153fc8ceb1f33fefe743de27487"
+    },
+    {
+      "packet_id": "PKT-B003C052-0006",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 126,
+      "step_end": 150,
+      "step_count": 25,
+      "input_tokens": 42498,
+      "output_tokens": 7556,
+      "roles": [
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "USER_INPUT",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "0217e7d790a1ccbab420a8dc382fd685cb896a2f5cbbdcb816c64841118e04b0"
+    },
+    {
+      "packet_id": "PKT-B003C052-0007",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 151,
+      "step_end": 175,
+      "step_count": 25,
+      "input_tokens": 38907,
+      "output_tokens": 13001,
+      "roles": [
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE",
+        "USER_INPUT"
+      ],
+      "payload_sha256": "a4b24559c20640cfcd4379fcf21e4c95b44aeb996a473c500f39f247ba8b9e41"
+    },
+    {
+      "packet_id": "PKT-B003C052-0008",
+      "session_id": "b003c052-bc07-4464-bf3e-b36709301e4f",
+      "surface": "agy_cli",
+      "step_start": 176,
+      "step_end": 182,
+      "step_count": 7,
+      "input_tokens": 9169,
+      "output_tokens": 2092,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE"
+      ],
+      "payload_sha256": "ecc3a98eae5ff3f911f761affad168c24497839805e966a59224088ec19d8708"
+    }
+  ],
+  "cluster_merkle_sha256": "ceb62fb06e6518212a9abd9eed09593209aa24a90e51974a74aea57bee20f93b"
+}

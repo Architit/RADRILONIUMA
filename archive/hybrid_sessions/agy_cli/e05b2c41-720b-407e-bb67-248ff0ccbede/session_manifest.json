@@ -1,0 +1,19 @@
+{
+  "schema": "LAM_HYBRID_SESSION_DIRECTORY_MANIFEST_V2",
+  "session_id": "e05b2c41-720b-407e-bb67-248ff0ccbede",
+  "surface": "agy_cli",
+  "created_or_updated_at_utc": "2026-12-02T09:52:41.387921+00:00",
+  "source_dir": "/mnt/c/Users/BushM/.gemini/antigravity-cli/brain/e05b2c41-720b-407e-bb67-248ff0ccbede",
+  "transcript_present": true,
+  "transcript_mtime_ns": 1796181839616062600,
+  "total_steps": 64,
+  "total_bytes": 207342,
+  "packet_count": 3,
+  "cluster_merkle_sha256": "6f6806f6823467a75a4240e00b18219c500194480c33aa02f95a294509debc3b",
+  "archive_paths": {
+    "repo_github_archive_dir": "/root/RADRILONIUMA/archive/hybrid_sessions/agy_cli/e05b2c41-720b-407e-bb67-248ff0ccbede",
+    "windows_gateway_dir": "/mnt/c/Users/BushM/.gateway/hybrid_sessions/agy_cli/e05b2c41-720b-407e-bb67-248ff0ccbede",
+    "gdrive_remote_dir": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/agy_cli/e05b2c41-720b-407e-bb67-248ff0ccbede",
+    "github_remote_path": "archive/hybrid_sessions/agy_cli/e05b2c41-720b-407e-bb67-248ff0ccbede"
+  }
+}

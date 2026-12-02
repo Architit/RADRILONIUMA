@@ -1,0 +1,129 @@
+{
+  "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
+  "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "surface": "agy_cli",
+  "clustered_at_utc": "2026-12-02T09:55:58.688749+00:00",
+  "total_steps": 169,
+  "total_bytes": 306414,
+  "total_input_tokens": 492883,
+  "total_output_tokens": 69714,
+  "packet_step_window": 25,
+  "packet_count": 7,
+  "packets": [
+    {
+      "packet_id": "PKT-648F4BF5-0001",
+      "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "agy_cli",
+      "step_start": 1,
+      "step_end": 25,
+      "step_count": 25,
+      "input_tokens": 55766,
+      "output_tokens": 6196,
+      "roles": [
+        "USER_INPUT",
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "c4585cad906f7a5b7b35518977078b318d1a43979fa62797fb3af0bc409216e9"
+    },
+    {
+      "packet_id": "PKT-648F4BF5-0002",
+      "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "agy_cli",
+      "step_start": 26,
+      "step_end": 50,
+      "step_count": 25,
+      "input_tokens": 35170,
+      "output_tokens": 5101,
+      "roles": [
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "82f8c4d89bfeb56b3c0ffe65a002e4db49262ba6d9d769575f523f9fed7f299e"
+    },
+    {
+      "packet_id": "PKT-648F4BF5-0003",
+      "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "agy_cli",
+      "step_start": 51,
+      "step_end": 75,
+      "step_count": 25,
+      "input_tokens": 28445,
+      "output_tokens": 9837,
+      "roles": [
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "4f21ad985c9d6b2eef2d2c12c86f0efe6b323e3af92a11191dc052f1de23b283"
+    },
+    {
+      "packet_id": "PKT-648F4BF5-0004",
+      "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "agy_cli",
+      "step_start": 76,
+      "step_end": 100,
+      "step_count": 25,
+      "input_tokens": 141626,
+      "output_tokens": 8780,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE",
+        "USER_INPUT"
+      ],
+      "payload_sha256": "63ce95a3dcbbe9e2919eec4e24487e34dab57bb81d9208a89d86e31405405290"
+    },
+    {
+      "packet_id": "PKT-648F4BF5-0005",
+      "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "agy_cli",
+      "step_start": 101,
+      "step_end": 125,
+      "step_count": 25,
+      "input_tokens": 187386,
+      "output_tokens": 24581,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "379d93a3ed7b162057e0b6da4b289eef4c9219a5041b74f416dbca8c72656571"
+    },
+    {
+      "packet_id": "PKT-648F4BF5-0006",
+      "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "agy_cli",
+      "step_start": 126,
+      "step_end": 150,
+      "step_count": 25,
+      "input_tokens": 27947,
+      "output_tokens": 8910,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE",
+        "SYSTEM_MESSAGE",
+        "USER_INPUT"
+      ],
+      "payload_sha256": "acd5a846f2ead55e33b9d7bb0a4ccb4efbe450b42932068447d917249180740e"
+    },
+    {
+      "packet_id": "PKT-648F4BF5-0007",
+      "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "agy_cli",
+      "step_start": 151,
+      "step_end": 169,
+      "step_count": 19,
+      "input_tokens": 16543,
+      "output_tokens": 6309,
+      "roles": [
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "a51236fc92e29426d2bf2e535f2b44b05e47830c83bb2186117c1b10421708c3"
+    }
+  ],
+  "cluster_merkle_sha256": "a3fd121d601022cb898ccf5ed254231d8c1d88aedd10ecda6d26944f4822d02b"
+}

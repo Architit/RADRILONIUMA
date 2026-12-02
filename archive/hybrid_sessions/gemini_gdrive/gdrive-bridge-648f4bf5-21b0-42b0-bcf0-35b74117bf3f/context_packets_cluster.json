@@ -1,0 +1,27 @@
+{
+  "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
+  "session_id": "gdrive-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "surface": "gemini_gdrive",
+  "clustered_at_utc": "2026-11-29T00:32:50.961187+00:00",
+  "total_steps": 0,
+  "total_bytes": 0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "packet_step_window": 25,
+  "packet_count": 1,
+  "packets": [
+    {
+      "packet_id": "PKT-GDRIVE-B-0001",
+      "session_id": "gdrive-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "gemini_gdrive",
+      "step_start": 0,
+      "step_end": 0,
+      "step_count": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "state": "INITIALIZED_EMPTY_OR_METADATA_ONLY",
+      "packet_sha256": "a3e3badfdc8912adde3037582202a91a5b768e8cf7742c7812786740f2c141f7"
+    }
+  ],
+  "cluster_merkle_sha256": "af9e9d62fefa690610df6335a5f96e1da55966c6e19170d36c493245a61da3d5"
+}

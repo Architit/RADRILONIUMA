@@ -1,0 +1,9 @@
+{
+  "session_id": "apk-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "surface": "gemini_apk",
+  "linked_active_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "target_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "capsule_id": "SSN-CAPSULE-648F4BF5-18FE725C",
+  "cluster_merkle_sha256": "86ed221985d3701744ee1697268bf695b29c702bed7e61552ba9960967bdbd55",
+  "updated_at_utc": "2026-11-29T00:32:31.142279+00:00"
+}

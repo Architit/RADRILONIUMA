@@ -1,0 +1,27 @@
+{
+  "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
+  "session_id": "gmail-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "surface": "gemini_gmail",
+  "clustered_at_utc": "2026-11-29T00:32:50.705478+00:00",
+  "total_steps": 0,
+  "total_bytes": 0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0,
+  "packet_step_window": 25,
+  "packet_count": 1,
+  "packets": [
+    {
+      "packet_id": "PKT-GMAIL-BR-0001",
+      "session_id": "gmail-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+      "surface": "gemini_gmail",
+      "step_start": 0,
+      "step_end": 0,
+      "step_count": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "state": "INITIALIZED_EMPTY_OR_METADATA_ONLY",
+      "packet_sha256": "5320365341ab2d3df663a8e0d8a5dfa09d315b7cbfb9db85a61b1558b897a697"
+    }
+  ],
+  "cluster_merkle_sha256": "c85e6896e54263f48b20b4363e63adc39472c546034017fcbe7e8eb6d182412c"
+}

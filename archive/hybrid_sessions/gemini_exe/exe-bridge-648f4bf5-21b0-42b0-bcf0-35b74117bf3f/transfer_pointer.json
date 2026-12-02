@@ -1,0 +1,9 @@
+{
+  "session_id": "exe-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "surface": "gemini_exe",
+  "linked_active_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "target_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "capsule_id": "SSN-CAPSULE-648F4BF5-18FE725C",
+  "cluster_merkle_sha256": "cc8122bf35d0fe5838002803cb4a8936fcc17771215c56e59cded37a87c6587a",
+  "updated_at_utc": "2026-11-29T00:32:31.142279+00:00"
+}

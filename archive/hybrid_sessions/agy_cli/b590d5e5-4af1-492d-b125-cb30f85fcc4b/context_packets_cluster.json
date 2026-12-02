@@ -1,0 +1,80 @@
+{
+  "schema": "LAM_ARCHIVATOR_CONTEXT_PACKET_CLUSTER_V2",
+  "session_id": "b590d5e5-4af1-492d-b125-cb30f85fcc4b",
+  "surface": "agy_cli",
+  "clustered_at_utc": "2026-12-02T09:56:30.981711+00:00",
+  "total_steps": 96,
+  "total_bytes": 223261,
+  "total_input_tokens": 180321,
+  "total_output_tokens": 46129,
+  "packet_step_window": 25,
+  "packet_count": 4,
+  "packets": [
+    {
+      "packet_id": "PKT-B590D5E5-0001",
+      "session_id": "b590d5e5-4af1-492d-b125-cb30f85fcc4b",
+      "surface": "agy_cli",
+      "step_start": 1,
+      "step_end": 25,
+      "step_count": 25,
+      "input_tokens": 51685,
+      "output_tokens": 7974,
+      "roles": [
+        "USER_INPUT",
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "6e89c2ad9f0997540b2c10aa224e6bb66b5e28b3a76132fc3e191e90d2b428f3"
+    },
+    {
+      "packet_id": "PKT-B590D5E5-0002",
+      "session_id": "b590d5e5-4af1-492d-b125-cb30f85fcc4b",
+      "surface": "agy_cli",
+      "step_start": 26,
+      "step_end": 50,
+      "step_count": 25,
+      "input_tokens": 44025,
+      "output_tokens": 8249,
+      "roles": [
+        "GENERIC",
+        "SYSTEM_MESSAGE",
+        "PLANNER_RESPONSE"
+      ],
+      "payload_sha256": "72a8be81fdbbd9c6328e83b81511769d67cc50ae1a7f2fc91d3760299c78ab8f"
+    },
+    {
+      "packet_id": "PKT-B590D5E5-0003",
+      "session_id": "b590d5e5-4af1-492d-b125-cb30f85fcc4b",
+      "surface": "agy_cli",
+      "step_start": 51,
+      "step_end": 75,
+      "step_count": 25,
+      "input_tokens": 37715,
+      "output_tokens": 21898,
+      "roles": [
+        "GENERIC",
+        "PLANNER_RESPONSE",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "44bfff1313c9182ab3a50db0342ca725a98aea718ded20057d9c71d07b24d4ce"
+    },
+    {
+      "packet_id": "PKT-B590D5E5-0004",
+      "session_id": "b590d5e5-4af1-492d-b125-cb30f85fcc4b",
+      "surface": "agy_cli",
+      "step_start": 76,
+      "step_end": 96,
+      "step_count": 21,
+      "input_tokens": 46896,
+      "output_tokens": 8008,
+      "roles": [
+        "PLANNER_RESPONSE",
+        "GENERIC",
+        "SYSTEM_MESSAGE"
+      ],
+      "payload_sha256": "6b8b1d4ea51320e931893b050e62c89b9b1e8edf9492f853d6f343874e31940c"
+    }
+  ],
+  "cluster_merkle_sha256": "9451407bc0a436ccb91cd87be35b422abedc8fe8820cc0d22937af9cd5b69032"
+}

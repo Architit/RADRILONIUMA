@@ -1,0 +1,151 @@
+{
+  "schema": "SOVEREIGN_CROSS_SESSION_MEMORY_V1",
+  "updated_at_utc": "2026-12-02T09:57:49Z",
+  "source_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "synced_surfaces": [
+    "agy_cli",
+    "gemini_apk",
+    "gemini_exe",
+    "gemini_gmail",
+    "gemini_gdrive"
+  ],
+  "hardware_and_storage_truth": {
+    "host_laptop": "LENOVO 80Q7 (IdeaPad 300-15ISK) / Intel Core i5-6200U / Windows 11 + WSL2 Ubuntu",
+    "drives": {
+      "C:": {
+        "model": "SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)",
+        "filesystem": "NTFS",
+        "total_gb": 118.26,
+        "used_gb": 82.87,
+        "free_gb": 35.39
+      },
+      "D:": {
+        "model": "Samsung PSSD T7 (Partition 1, Label: Новый том, S/N K383408X0SNLM7S)",
+        "filesystem": "NTFS",
+        "total_gb": 1006.85,
+        "used_gb": 81.72,
+        "free_gb": 925.14
+      },
+      "E:": {
+        "model": "Samsung PSSD T7 (Partition 2, Label: DATA_BASE, S/N K383408X0SNLM7S)",
+        "filesystem": "NTFS",
+        "total_gb": 500.0,
+        "used_gb": 307.8,
+        "free_gb": 192.2
+      },
+      "F:": {
+        "status": "ACTIVE_REPLACEMENT_USB_PROVISIONED",
+        "model": "PHILIPS USB",
+        "label": "PHILIPS UFD",
+        "filesystem": "FAT32",
+        "partition_style": "MBR",
+        "total_gb": 431.51,
+        "used_gb": 299.8,
+        "free_gb": 131.71,
+        "top_level_entries": [
+          "$RECYCLE.BIN",
+          ".tmp.driveupload",
+          "ARK",
+          "ATESIRT_VAULT_ARCHIVE",
+          "ATPLT_STARTUP_MANAGER",
+          "Ariergard_BLACK_SHADOW_GUARD_00",
+          "COCOON_PARALLEL_SESSIONS",
+          "CORE",
+          "ISO_FRESH",
+          "LAZARET",
+          "MASTER_CLOUD_BACKUP_2026_10_24",
+          "New folder",
+          "ONEDRIVE_EXPORT_LKISES",
+          "ONEDRIVE_FULL_ARCHIVE_LKISES01",
+          "RADRILONIUMA_ARCHIVE_2026_10_18",
+          "RADRILONIUMA_DATA",
+          "RADRILONIUMA_DATA_BASE_SEGMENTS",
+          "RADRILONIUMA_OS",
+          "SOVEREIGN_CROSS_SESSION_MEMORY.json",
+          "SOVEREIGN_CROSS_SESSION_MEMORY.md",
+          "SSN_TRANSFER_CAPSULE.json",
+          "System",
+          "USB_STAGE",
+          "WSL_MESH_STORE",
+          "a",
+          "b",
+          "d",
+          "google drive",
+          "l"
+        ],
+        "replacement_history": {
+          "previous_broken_drive": "VendorCo ProductCode USB Device (S/N 5981171117099154059, fake/corrupt 250GB, label UBUNTU 26_0)",
+          "failure_details": "Memory corrupted written data to 0xFF/0x00 (verified 2026-11-18); USB connector physically bent ~45 deg after laptop drop on 2026-11-20/21; retired permanently.",
+          "replacement_date": "2026-11-21T22:38+01:00",
+          "intact_recovery_sources": [
+            "E:\\RADRILONIUMA_ARCHIVE_2026_10_18\\FLASH_DRIVE_F_SNAPSHOT (8.08 GB intact Ubuntu 26.04 + GOD_SEED_INIT + ATESIRT_VAULT_ARCHIVE; minimal.squashfs 3.19 GB magic=hsqs)",
+            "D:\\BACKUP_STAGING\\HOST_LAPTOP_FULL_2026_11_18\\WSL_LOCAL_MNT_F (Nov 18 autoinstall/nocloud/GOD_SEED_INIT updates)",
+            "D:\\BACKUP_STAGING\\USB_G_RESCUE (2.43 GB intact GOD_SEED_COCOON_CORE + GOD_SEED_CORE)"
+          ],
+          "provisioned_on_new_philips_f": true
+        }
+      }
+    }
+  },
+  "critical_durable_facts": [
+    {
+      "id": "FACT-HW-F-REPLACEMENT",
+      "category": "hardware",
+      "date": "2026-11-22",
+      "summary": "Старая флешка F: (VendorCo 250GB, S/N 5981171117099154059) сломана (битая память 0xFF/0x00 + погнут разъём на 45° после падения ноутбука 20-21.11). Текущая F: — НОВАЯ флешка PHILIPS USB (метка PHILIPS UFD, 29.28 GB FAT32, MBR). Она загружена целыми образами Ubuntu 26.04 (minimal.squashfs hsqs), GOD_SEED_INIT, USB_G_RESCUE, Play Release 2026.11.22, Master Plan Bundle и холодным бэкапом Telegram tdata."
+    },
+    {
+      "id": "FACT-TG-LOST-SIM",
+      "category": "accounts",
+      "date": "2026-11-22",
+      "summary": "Основной украинский Telegram-аккаунт @Kirihanis (ID 1989698164, +380735214183) НЕ имеет физической SIM-карты (живёт только за счёт активных сессий на телефоне и в Telegram Desktop\\tdata). Холодный локальный бэкап tdata лежит ТОЛЬКО локально на D:\\BACKUP_STAGING\\TELEGRAM_DESKTOP_TDATA_COLD_BACKUP_2026_11_22 и F:\\ATESIRT_VAULT_ARCHIVE\\TELEGRAM_DESKTOP_TDATA_COLD_BACKUP_2026_11_22 (никогда не выгружать в GitHub/публичное облако!)."
+    },
+    {
+      "id": "FACT-PLAY-CONSOLE",
+      "category": "release",
+      "date": "2026-11-22",
+      "summary": "Play Market релиз 2026.11.22 (versionCode 202611221, com.architit.radriloniuma) собран и подписан (C:\\setup\\radriloniuma_os_play_internal.aab / .apk). В Play Store страница 'Файл не найден' до завершения верификации аккаунта разработчика Jungle Vault NL (KvK 42059584, D-U-N-S 473924219). Весь пакет PDF-документов готов в C:\\setup\\PLAY_CONSOLE_VERIFICATION_DOCS_2026_11_22 и gdrive:RADRILONIUMA_PLAY_RELEASES/VERIFICATION_DOCS_2026_11_22/."
+    },
+    {
+      "id": "FACT-AUDIO-CALIBRATION",
+      "category": "hardware",
+      "date": "2026-11-22",
+      "summary": "Микрофон Lenovo Conexant SmartAudio HD откалиброван через C:\\setup\\audio_endpoint_controller.exe: 0.00 dB (scalar 0.535), PKEY_AudioEndpoint_Disable_SysFx=0 (исправляет аппаратную инверсию фазы правого канала; corr=+0.9963, quality=92.0). Bluetooth HFP профили отключены, чтобы не ломать микрофон."
+    },
+    {
+      "id": "FACT-UBUNTU-NATIVE-AGY",
+      "category": "infrastructure",
+      "date": "2026-11-22",
+      "summary": "/usr/local/bin/agy в WSL2 Ubuntu переведён на нативный Linux ELF64 бинарник /root/.local/bin/agy (v1.5.11) вместо Windows agy.exe. Работают headless PM2 демоны: core-gateway (:3000/:3001), ssn-socket-gateway (:5280), trianiuma-mcp-core, trilaptop-agent-engine (:11435 Local Gemma failover), autopilot-core, bot-service (Telegram Autopilot), origin-home-tunnel, terminal-broadcast-daemon (ttyd :7681)."
+    },
+    {
+      "id": "FACT-SSN-HOTSPOT-FIRST",
+      "category": "protocol",
+      "date": "2026-11-22",
+      "summary": "cluster_mesh_ssn_orchestrator.py сначала поднимает Mobile Hotspot (192.168.137.1), и честно рапортует NOT_CONNECTED_TO_REBOOT_PROTOCOL для DEV_02_ATESIRT и DEV_02B_KEN_REDMI, если телефоны вне зоны hotspot (без фейкового ACK_READY)."
+    },
+    {
+      "id": "FACT-LAZARET-NO-DELETE",
+      "category": "safety",
+      "date": "2026-11-22",
+      "summary": "Сломанные скрипты/автозапуски НИКОГДА не удаляются — они лечатся и карантинятся в C:\\Users\\BushM\\LAZARET\\QUARANTINE_HEAL_2026_11_22\\."
+    }
+  ],
+  "active_endpoints": {
+    "wan_tunnel_url": "https://statements-deleted-providers-judy.trycloudflare.com",
+    "local_gemma_endpoint": "http://127.0.0.1:11435",
+    "cockpit_gateway_local": "http://127.0.0.1:3000",
+    "ubuntu_ttyd_local": "http://127.0.0.1:7681",
+    "github_repo": "https://github.com/Architit/RADRILONIUMA.git",
+    "gdrive_hybrid_root": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/"
+  },
+  "canonical_memory_paths": {
+    "wsl_gateway_json": "/root/RADRILONIUMA/.gateway/SOVEREIGN_CROSS_SESSION_MEMORY.json",
+    "wsl_repo_md": "/root/RADRILONIUMA/SOVEREIGN_CROSS_SESSION_MEMORY.md",
+    "win_gateway_json": "C:\\Users\\BushM\\.gateway\\SOVEREIGN_CROSS_SESSION_MEMORY.json",
+    "win_gateway_md": "C:\\Users\\BushM\\.gateway\\SOVEREIGN_CROSS_SESSION_MEMORY.md",
+    "usb_f_md": "F:\\SOVEREIGN_CROSS_SESSION_MEMORY.md",
+    "gdrive_md": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/SOVEREIGN_CROSS_SESSION_MEMORY.md"
+  },
+  "memory_sha256": "66df4c2c15a8ef534dae2dbd58d6a3500bf088574689cc457eb7cc2ba960585a"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "LAM_HYBRID_SESSION_DIRECTORY_MANIFEST_V2",
+  "session_id": "gdrive-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+  "surface": "gemini_gdrive",
+  "created_or_updated_at_utc": "2026-11-29T00:32:31.142279+00:00",
+  "source_dir": "/root/RADRILONIUMA/.gateway/hybrid_surfaces/gemini_gdrive",
+  "transcript_present": false,
+  "transcript_mtime_ns": 0,
+  "total_steps": 0,
+  "total_bytes": 0,
+  "packet_count": 1,
+  "cluster_merkle_sha256": "af9e9d62fefa690610df6335a5f96e1da55966c6e19170d36c493245a61da3d5",
+  "archive_paths": {
+    "repo_github_archive_dir": "/root/RADRILONIUMA/archive/hybrid_sessions/gemini_gdrive/gdrive-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+    "windows_gateway_dir": "/mnt/c/Users/BushM/.gateway/hybrid_sessions/gemini_gdrive/gdrive-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+    "gdrive_remote_dir": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/gemini_gdrive/gdrive-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
+    "github_remote_path": "archive/hybrid_sessions/gemini_gdrive/gdrive-bridge-648f4bf5-21b0-42b0-bcf0-35b74117bf3f"
+  }
+}
