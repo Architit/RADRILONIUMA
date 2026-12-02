@@ -1,9 +1,9 @@
 {
   "schema": "LAM_ARCHIVATOR_HYBRID_CLUSTER_INDEX_V2",
-  "synchronized_at_utc": "2026-12-02T16:00:30.276296+00:00",
+  "synchronized_at_utc": "2026-12-02T16:02:51.909142+00:00",
   "active_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "target_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
-  "capsule_id": "SSN-CAPSULE-648F4BF5-F8854E4E",
+  "capsule_id": "SSN-CAPSULE-648F4BF5-EFD21BF6",
   "total_sessions_clustered": 326,
   "surfaces_clustered": {
     "agy_cli": 322,
@@ -106,7 +106,7 @@
       "schema": "LAM_HYBRID_SESSION_DIRECTORY_MANIFEST_V2",
       "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
       "surface": "agy_cli",
-      "created_or_updated_at_utc": "2026-12-02T16:00:30.276296+00:00",
+      "created_or_updated_at_utc": "2026-12-02T16:02:51.909142+00:00",
       "source_dir": "/mnt/c/Users/BushM/.gemini/antigravity-cli/brain/648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
       "transcript_present": true,
       "transcript_mtime_ns": 1795913399558928000,
