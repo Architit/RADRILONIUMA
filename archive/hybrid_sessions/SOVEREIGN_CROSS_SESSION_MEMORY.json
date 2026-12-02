@@ -1,6 +1,6 @@
 {
   "schema": "SOVEREIGN_CROSS_SESSION_MEMORY_V1",
-  "updated_at_utc": "2026-12-02T18:21:39Z",
+  "updated_at_utc": "2026-12-02T18:23:57Z",
   "source_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "synced_surfaces": [
     "agy_cli",
@@ -23,7 +23,7 @@
         "model": "Samsung PSSD T7 (Partition 1, Label: Новый том, S/N K383408X0SNLM7S)",
         "filesystem": "NTFS",
         "total_gb": 1006.85,
-        "used_gb": 81.69,
+        "used_gb": 81.7,
         "free_gb": 925.16
       },
       "E:": {
@@ -147,5 +147,5 @@
     "usb_f_md": "F:\\SOVEREIGN_CROSS_SESSION_MEMORY.md",
     "gdrive_md": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/SOVEREIGN_CROSS_SESSION_MEMORY.md"
   },
-  "memory_sha256": "d592422adb8421cb270679a34c0dda27845b8e4318b1d9e25c240fb9e7b68db3"
+  "memory_sha256": "3f2a51cd4eeefca4dcbc5101a296449927b872825a9d473686f365fa2afb835f"
 }
