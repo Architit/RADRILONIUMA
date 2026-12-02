@@ -1,9 +1,9 @@
 # SOVEREIGN CROSS-SESSION & CROSS-ENVIRONMENT MEMORY ANCHOR
 
-- **Updated (UTC):** `2026-12-02T20:08:30Z`
+- **Updated (UTC):** `2026-12-02T20:10:51Z`
 - **Active Session:** `648f4bf5-21b0-42b0-bcf0-35b74117bf3f`
 - **Synced Surfaces:** `agy_cli, gemini_apk, gemini_exe, gemini_gmail, gemini_gdrive`
-- **Integrity SHA-256:** `a303e6c5dd93d325`
+- **Integrity SHA-256:** `d7fce688034f8d5a`
 
 ## 1. Live Hardware & Storage Truth (NO STALE ASSUMPTIONS)
 - **C: (NVMe):** `SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)` — `34.9 GB` free / `118.26 GB`
