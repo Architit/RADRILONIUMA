@@ -4,8 +4,8 @@
   "primary_surface": "agy_cli",
   "linked_active_agy_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "target_handoff_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
-  "capsule_id": "SSN-CAPSULE-648F4BF5-0817B3C7",
-  "synchronized_at_utc": "2026-12-02T15:46:52.996910+00:00",
+  "capsule_id": "SSN-CAPSULE-648F4BF5-8FAC2994",
+  "synchronized_at_utc": "2026-12-02T15:49:13.777807+00:00",
   "surface_capabilities": {
     "surface_id": "agy_cli",
     "legacy_code": "bin",
