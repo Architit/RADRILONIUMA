@@ -1,6 +1,6 @@
 {
   "schema": "SOVEREIGN_CROSS_SESSION_MEMORY_V1",
-  "updated_at_utc": "2026-12-02T12:58:45Z",
+  "updated_at_utc": "2026-12-02T13:01:09Z",
   "source_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "synced_surfaces": [
     "agy_cli",
@@ -147,5 +147,5 @@
     "usb_f_md": "F:\\SOVEREIGN_CROSS_SESSION_MEMORY.md",
     "gdrive_md": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/SOVEREIGN_CROSS_SESSION_MEMORY.md"
   },
-  "memory_sha256": "9d9bb6a25d6ed15343c06d544cec3bac93129247b145cee50af4fae1805f1644"
+  "memory_sha256": "4c72842b228eba9bc09b6839ad9c7cb4933c6e708c3a38a15cf48aa345250d84"
 }
