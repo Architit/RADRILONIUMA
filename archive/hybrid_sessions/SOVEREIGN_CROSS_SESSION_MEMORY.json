@@ -1,6 +1,6 @@
 {
   "schema": "SOVEREIGN_CROSS_SESSION_MEMORY_V1",
-  "updated_at_utc": "2026-12-02T10:55:14Z",
+  "updated_at_utc": "2026-12-02T10:57:35Z",
   "source_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "synced_surfaces": [
     "agy_cli",
@@ -16,8 +16,8 @@
         "model": "SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)",
         "filesystem": "NTFS",
         "total_gb": 118.26,
-        "used_gb": 82.93,
-        "free_gb": 35.33
+        "used_gb": 82.92,
+        "free_gb": 35.34
       },
       "D:": {
         "model": "Samsung PSSD T7 (Partition 1, Label: Новый том, S/N K383408X0SNLM7S)",
@@ -147,5 +147,5 @@
     "usb_f_md": "F:\\SOVEREIGN_CROSS_SESSION_MEMORY.md",
     "gdrive_md": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/SOVEREIGN_CROSS_SESSION_MEMORY.md"
   },
-  "memory_sha256": "951dcef62889b12764a921cd492649772f5713fec90abd9168fd1985e925e902"
+  "memory_sha256": "5ec6a6ec99bd6986fa1cfd2a59f3c71b7685919f8245191e893b418f53111d03"
 }
