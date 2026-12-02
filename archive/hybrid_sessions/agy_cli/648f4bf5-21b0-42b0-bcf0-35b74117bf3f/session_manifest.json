@@ -2,7 +2,7 @@
   "schema": "LAM_HYBRID_SESSION_DIRECTORY_MANIFEST_V2",
   "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "surface": "agy_cli",
-  "created_or_updated_at_utc": "2026-12-02T12:55:45.382244+00:00",
+  "created_or_updated_at_utc": "2026-12-02T12:58:10.259558+00:00",
   "source_dir": "/mnt/c/Users/BushM/.gemini/antigravity-cli/brain/648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "transcript_present": true,
   "transcript_mtime_ns": 1795913399558928000,
