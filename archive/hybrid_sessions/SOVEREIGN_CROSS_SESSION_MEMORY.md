@@ -1,13 +1,13 @@
 # SOVEREIGN CROSS-SESSION & CROSS-ENVIRONMENT MEMORY ANCHOR
 
-- **Updated (UTC):** `2026-12-03T02:00:02Z`
+- **Updated (UTC):** `2026-12-03T02:07:21Z`
 - **Active Session:** `648f4bf5-21b0-42b0-bcf0-35b74117bf3f`
 - **Synced Surfaces:** `agy_cli, gemini_apk, gemini_exe, gemini_gmail, gemini_gdrive`
-- **Integrity SHA-256:** `6e55941917c2eda7`
+- **Integrity SHA-256:** `88e1238468e0abf1`
 
 ## 1. Live Hardware & Storage Truth (NO STALE ASSUMPTIONS)
-- **C: (NVMe):** `SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)` — `34.52 GB` free / `118.26 GB`
-- **D: (Samsung T7 P1):** `925.38 GB` free / `1006.85 GB`
+- **C: (NVMe):** `SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)` — `34.5 GB` free / `118.26 GB`
+- **D: (Samsung T7 P1):** `925.36 GB` free / `1006.85 GB`
 - **E: (Samsung T7 P2 `DATA_BASE`):** `192.15 GB` free / `500.0 GB`
 - **F: (CURRENT USB):** **`PHILIPS USB` (Label `PHILIPS UFD`, `FAT32`, `431.51 GB` total, `131.71 GB` free)** — **REPLACED broken `VendorCo 250GB` USB (corrupt 0xFF/0x00 + bent connector 45 deg on Nov 20–21, 2026)!**
 
