@@ -1,9 +1,9 @@
 {
   "schema": "LAM_ARCHIVATOR_HYBRID_CLUSTER_INDEX_V2",
-  "synchronized_at_utc": "2026-12-09T02:26:05.339846+00:00",
+  "synchronized_at_utc": "2026-12-09T02:46:50.623287+00:00",
   "active_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "target_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
-  "capsule_id": "SSN-CAPSULE-648F4BF5-2282D642",
+  "capsule_id": "SSN-CAPSULE-648F4BF5-0B35035B",
   "total_sessions_clustered": 326,
   "surfaces_clustered": {
     "agy_cli": 322,
@@ -106,19 +106,38 @@
       "schema": "LAM_HYBRID_SESSION_DIRECTORY_MANIFEST_V2",
       "session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
       "surface": "agy_cli",
-      "created_or_updated_at_utc": "2026-12-09T02:26:05.339846+00:00",
+      "created_or_updated_at_utc": "2026-12-09T02:46:50.623287+00:00",
       "source_dir": "/mnt/c/Users/BushM/.gemini/antigravity-cli/brain/648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
       "transcript_present": true,
-      "transcript_mtime_ns": 1795913399558928000,
-      "total_steps": 169,
-      "total_bytes": 306414,
-      "packet_count": 7,
-      "cluster_merkle_sha256": "a3fd121d601022cb898ccf5ed254231d8c1d88aedd10ecda6d26944f4822d02b",
+      "transcript_mtime_ns": 1796784407867232300,
+      "total_steps": 50,
+      "total_bytes": 68334,
+      "packet_count": 2,
+      "cluster_merkle_sha256": "79c352f18ea69f8654abd9d6fa908bffe1d39a89213c8dd83360367514ad9ae8",
       "archive_paths": {
         "repo_github_archive_dir": "/root/RADRILONIUMA/archive/hybrid_sessions/agy_cli/648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
         "windows_gateway_dir": "/mnt/c/Users/BushM/.gateway/hybrid_sessions/agy_cli/648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
         "gdrive_remote_dir": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/agy_cli/648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
         "github_remote_path": "archive/hybrid_sessions/agy_cli/648f4bf5-21b0-42b0-bcf0-35b74117bf3f"
+      }
+    },
+    {
+      "schema": "LAM_HYBRID_SESSION_DIRECTORY_MANIFEST_V2",
+      "session_id": "560127fe-00ec-4f93-b040-b4531d54e04d",
+      "surface": "agy_cli",
+      "created_or_updated_at_utc": "2026-11-22T12:01:05.232712+00:00",
+      "source_dir": "/mnt/c/Users/BushM/.gemini/antigravity-cli/brain/560127fe-00ec-4f93-b040-b4531d54e04d",
+      "transcript_present": true,
+      "transcript_mtime_ns": 1795145712297605000,
+      "total_steps": 455,
+      "total_bytes": 1033918,
+      "packet_count": 19,
+      "cluster_merkle_sha256": "a52feb2bc08241a63f095271d0d44c8dd6070aaf2d83a2104fdd01e8368ff89d",
+      "archive_paths": {
+        "repo_github_archive_dir": "/root/RADRILONIUMA/archive/hybrid_sessions/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d",
+        "windows_gateway_dir": "/mnt/c/Users/BushM/.gateway/hybrid_sessions/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d",
+        "gdrive_remote_dir": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d",
+        "github_remote_path": "archive/hybrid_sessions/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d"
       }
     },
     {
@@ -537,25 +556,6 @@
         "windows_gateway_dir": "/mnt/c/Users/BushM/.gateway/hybrid_sessions/agy_cli/9ebf1ab2-3f1f-40e3-9597-67a4be832155",
         "gdrive_remote_dir": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/agy_cli/9ebf1ab2-3f1f-40e3-9597-67a4be832155",
         "github_remote_path": "archive/hybrid_sessions/agy_cli/9ebf1ab2-3f1f-40e3-9597-67a4be832155"
-      }
-    },
-    {
-      "schema": "LAM_HYBRID_SESSION_DIRECTORY_MANIFEST_V2",
-      "session_id": "560127fe-00ec-4f93-b040-b4531d54e04d",
-      "surface": "agy_cli",
-      "created_or_updated_at_utc": "2026-11-22T12:01:05.232712+00:00",
-      "source_dir": "/mnt/c/Users/BushM/.gemini/antigravity-cli/brain/560127fe-00ec-4f93-b040-b4531d54e04d",
-      "transcript_present": true,
-      "transcript_mtime_ns": 1795145712297605000,
-      "total_steps": 455,
-      "total_bytes": 1033918,
-      "packet_count": 19,
-      "cluster_merkle_sha256": "a52feb2bc08241a63f095271d0d44c8dd6070aaf2d83a2104fdd01e8368ff89d",
-      "archive_paths": {
-        "repo_github_archive_dir": "/root/RADRILONIUMA/archive/hybrid_sessions/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d",
-        "windows_gateway_dir": "/mnt/c/Users/BushM/.gateway/hybrid_sessions/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d",
-        "gdrive_remote_dir": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d",
-        "github_remote_path": "archive/hybrid_sessions/agy_cli/560127fe-00ec-4f93-b040-b4531d54e04d"
       }
     },
     {
