@@ -1,14 +1,14 @@
 # SOVEREIGN CROSS-SESSION & CROSS-ENVIRONMENT MEMORY ANCHOR
 
-- **Updated (UTC):** `2026-12-09T02:25:14Z`
+- **Updated (UTC):** `2026-12-09T02:27:06Z`
 - **Active Session:** `648f4bf5-21b0-42b0-bcf0-35b74117bf3f`
 - **Synced Surfaces:** `agy_cli, gemini_apk, gemini_exe, gemini_gmail, gemini_gdrive`
-- **Integrity SHA-256:** `04a3b81f48bcdfc3`
+- **Integrity SHA-256:** `623cc836863c7871`
 
 ## 1. Live Hardware & Storage Truth (NO STALE ASSUMPTIONS)
 - **C: (NVMe):** `SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)` — `27.1 GB` free / `118.26 GB`
-- **D: (Samsung T7 P1):** `921.85 GB` free / `1006.85 GB`
-- **E: (Samsung T7 P2 `DATA_BASE`):** `921.85 GB` free / `1006.85 GB`
+- **D: (Samsung T7 P1):** `921.89 GB` free / `1006.85 GB`
+- **E: (Samsung T7 P2 `DATA_BASE`):** `921.89 GB` free / `1006.85 GB`
 - **F: (CURRENT USB):** **`PHILIPS USB` (Label `PHILIPS UFD`, `FAT32`, `431.51 GB` total, `131.71 GB` free)** — **REPLACED broken `VendorCo 250GB` USB (corrupt 0xFF/0x00 + bent connector 45 deg on Nov 20–21, 2026)!**
 
 ## 2. Mandatory Durable Facts (Recalled Across ALL AGY CLI & Gemini Sessions)
