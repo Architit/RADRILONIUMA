@@ -1,6 +1,6 @@
 {
   "schema": "SOVEREIGN_CROSS_SESSION_MEMORY_V1",
-  "updated_at_utc": "2026-12-03T03:13:16Z",
+  "updated_at_utc": "2026-12-09T02:25:14Z",
   "source_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "synced_surfaces": [
     "agy_cli",
@@ -16,22 +16,22 @@
         "model": "SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)",
         "filesystem": "NTFS",
         "total_gb": 118.26,
-        "used_gb": 83.6,
-        "free_gb": 34.66
+        "used_gb": 91.16,
+        "free_gb": 27.1
       },
       "D:": {
         "model": "Samsung PSSD T7 (Partition 1, Label: Новый том, S/N K383408X0SNLM7S)",
         "filesystem": "NTFS",
         "total_gb": 1006.85,
-        "used_gb": 81.49,
-        "free_gb": 925.36
+        "used_gb": 85.0,
+        "free_gb": 921.85
       },
       "E:": {
         "model": "Samsung PSSD T7 (Partition 2, Label: DATA_BASE, S/N K383408X0SNLM7S)",
         "filesystem": "NTFS",
-        "total_gb": 500.0,
-        "used_gb": 307.85,
-        "free_gb": 192.15
+        "total_gb": 1006.85,
+        "used_gb": 85.0,
+        "free_gb": 921.85
       },
       "F:": {
         "status": "ACTIVE_REPLACEMENT_USB_PROVISIONED",
@@ -49,8 +49,10 @@
           "ATESIRT_VAULT_ARCHIVE",
           "ATPLT_STARTUP_MANAGER",
           "Ariergard_BLACK_SHADOW_GUARD_00",
+          "BACKUP_GENESIS_USB_2026_12_03",
           "COCOON_PARALLEL_SESSIONS",
           "CORE",
+          "GEMINI_NOTEBOOK_SOVEREIGN_VAULT",
           "ISO_FRESH",
           "LAZARET",
           "MASTER_CLOUD_BACKUP_2026_10_24",
@@ -147,5 +149,5 @@
     "usb_f_md": "F:\\SOVEREIGN_CROSS_SESSION_MEMORY.md",
     "gdrive_md": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/SOVEREIGN_CROSS_SESSION_MEMORY.md"
   },
-  "memory_sha256": "323eddb330068750703669f5995e9c2684204ee5e3ddbe309415c746ebb0f83f"
+  "memory_sha256": "04a3b81f48bcdfc36c28bc8257b79652af831fcb0389d5302bc3fecda044e13c"
 }
