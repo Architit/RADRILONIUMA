@@ -1,15 +1,15 @@
 # SOVEREIGN CROSS-SESSION & CROSS-ENVIRONMENT MEMORY ANCHOR
 
-- **Updated (UTC):** `2026-12-11T00:14:30Z`
+- **Updated (UTC):** `2026-12-16T18:51:18Z`
 - **Active Session:** `648f4bf5-21b0-42b0-bcf0-35b74117bf3f`
 - **Synced Surfaces:** `agy_cli, gemini_apk, gemini_exe, gemini_gmail, gemini_gdrive`
-- **Integrity SHA-256:** `57546720587d8d94`
+- **Integrity SHA-256:** `0b04cb90f978508c`
 
 ## 1. Live Hardware & Storage Truth (NO STALE ASSUMPTIONS)
-- **C: (NVMe):** `SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)` — `20.11 GB` free / `118.26 GB`
-- **D: (Samsung T7 P1):** `916.86 GB` free / `1006.85 GB`
+- **C: (NVMe):** `SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)` — `17.06 GB` free / `118.26 GB`
+- **D: (Samsung T7 P1):** `916.84 GB` free / `1006.85 GB`
 - **E: (Samsung T7 P2 `DATA_BASE`):** `191.67 GB` free / `500.0 GB`
-- **F: (CURRENT USB):** **`PHILIPS USB` (Label `PHILIPS UFD`, `FAT32`, `431.51 GB` total, `131.71 GB` free)** — **REPLACED broken `VendorCo 250GB` USB (corrupt 0xFF/0x00 + bent connector 45 deg on Nov 20–21, 2026)!**
+- **F: (CURRENT USB):** **`PHILIPS USB` (Label `PHILIPS UFD`, `FAT32`, `431.51 GB` total, `93.81 GB` free)** — **REPLACED broken `VendorCo 250GB` USB (corrupt 0xFF/0x00 + bent connector 45 deg on Nov 20–21, 2026)!**
 
 ## 2. Mandatory Durable Facts (Recalled Across ALL AGY CLI & Gemini Sessions)
 - **[FACT-HW-F-REPLACEMENT | 2026-11-22]:** Старая флешка F: (VendorCo 250GB, S/N 5981171117099154059) сломана (битая память 0xFF/0x00 + погнут разъём на 45° после падения ноутбука 20-21.11). Текущая F: — НОВАЯ флешка PHILIPS USB (метка PHILIPS UFD, 29.28 GB FAT32, MBR). Она загружена целыми образами Ubuntu 26.04 (minimal.squashfs hsqs), GOD_SEED_INIT, USB_G_RESCUE, Play Release 2026.11.22, Master Plan Bundle и холодным бэкапом Telegram tdata.

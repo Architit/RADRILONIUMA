@@ -1,6 +1,6 @@
 {
   "schema": "SOVEREIGN_CROSS_SESSION_MEMORY_V1",
-  "updated_at_utc": "2026-12-11T00:14:30Z",
+  "updated_at_utc": "2026-12-16T18:51:18Z",
   "source_session_id": "648f4bf5-21b0-42b0-bcf0-35b74117bf3f",
   "synced_surfaces": [
     "agy_cli",
@@ -16,15 +16,15 @@
         "model": "SAMSUNG MZYLF128HCHP-000L2 (119.24 GB NVMe/SATA, S/N S28YNX0H741215)",
         "filesystem": "NTFS",
         "total_gb": 118.26,
-        "used_gb": 98.15,
-        "free_gb": 20.11
+        "used_gb": 101.2,
+        "free_gb": 17.06
       },
       "D:": {
         "model": "Samsung PSSD T7 (Partition 1, Label: Новый том, S/N K383408X0SNLM7S)",
         "filesystem": "NTFS",
         "total_gb": 1006.85,
-        "used_gb": 89.99,
-        "free_gb": 916.86
+        "used_gb": 90.01,
+        "free_gb": 916.84
       },
       "E:": {
         "model": "Samsung PSSD T7 (Partition 2, Label: DATA_BASE, S/N K383408X0SNLM7S)",
@@ -40,8 +40,8 @@
         "filesystem": "FAT32",
         "partition_style": "MBR",
         "total_gb": 431.51,
-        "used_gb": 299.8,
-        "free_gb": 131.71,
+        "used_gb": 337.7,
+        "free_gb": 93.81,
         "top_level_entries": [
           "$RECYCLE.BIN",
           ".tmp.driveupload",
@@ -49,6 +49,8 @@
           "ATESIRT_VAULT_ARCHIVE",
           "ATPLT_STARTUP_MANAGER",
           "Ariergard_BLACK_SHADOW_GUARD_00",
+          "BACKUP_ATOR_20261213",
+          "BACKUP_BUSHMASTER_20261213",
           "BACKUP_GENESIS_USB_2026_12_03",
           "COCOON_PARALLEL_SESSIONS",
           "CORE",
@@ -149,5 +151,5 @@
     "usb_f_md": "F:\\SOVEREIGN_CROSS_SESSION_MEMORY.md",
     "gdrive_md": "gdrive:RADRILONIUMA_HYBRID_SESSIONS/SOVEREIGN_CROSS_SESSION_MEMORY.md"
   },
-  "memory_sha256": "57546720587d8d94f875972b0d68239b9300985325494a7bc779bb87c8e80e2e"
+  "memory_sha256": "0b04cb90f978508ce3022c28641d2f17e002685e2e72d7b0638e1a6a4ac635c2"
 }
