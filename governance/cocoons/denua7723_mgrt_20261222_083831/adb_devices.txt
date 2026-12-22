@@ -1,0 +1,3 @@
+List of devices attached
+R5CWA0D44EH            device usb:1-3 product:a34xeea model:SM_A346B device:a34x transport_id:1
+

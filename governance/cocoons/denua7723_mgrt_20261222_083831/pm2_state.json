@@ -1,0 +1,47 @@
+[
+  {
+    "name": "pty-bridge-17681",
+    "status": "online",
+    "restarts": 0
+  },
+  {
+    "name": "terminal-broadcast-daemon",
+    "status": "online",
+    "restarts": 0
+  },
+  {
+    "name": "atplt-https-tunnel",
+    "status": "online",
+    "restarts": 0
+  },
+  {
+    "name": "core-gateway",
+    "status": "online",
+    "restarts": 1
+  },
+  {
+    "name": "atplt-remote-proxy",
+    "status": "online",
+    "restarts": 0
+  },
+  {
+    "name": "adb-usb-tunnel",
+    "status": "online",
+    "restarts": 0
+  },
+  {
+    "name": "litert-bridge",
+    "status": "online",
+    "restarts": 0
+  },
+  {
+    "name": "mesh-ram-orchestrator",
+    "status": "online",
+    "restarts": 15
+  },
+  {
+    "name": "litellm-gateway",
+    "status": "online",
+    "restarts": 88
+  }
+]
